@@ -1,0 +1,23 @@
+Sample Conversation Demo 1
+User: I went to the bank yesterday.
+Bot: The word "bank" is ambiguous here. Do you mean "financial bank" or "river bank"?
+User: financial bank
+Bot: Understood. I will use "financial bank" for the word "bank". That means an institution where people keep, deposit, and borrow money. Please continue.
+User: I deposited my salary there.
+Bot: I resolved the references as: there -> at the bank. So I understand the message as: I deposited my salary at the bank. I am tracking the recent context around: bank. Please continue with the next part of the conversation.
+
+Sample Conversation Demo 2
+User: Rahul went to the bank. He sat near it.
+Bot: The word "bank" is ambiguous here. Do you mean "financial bank" or "river bank"?
+
+Sample Conversation Demo 3
+User: Riya met Sanya. She gave her a book.
+Bot: I resolved the references as: She -> Sanya, her -> Riya. So I understand the message as: Riya met Sanya. Sanya gave Riya a book. Please continue with the next part of the conversation.
+
+Sample Conversation Demo 4
+User: The crane lifted the steel beams.
+Bot: I interpreted "crane" as "construction crane" meaning a tall machine used for lifting heavy objects. I used the available context and memory to interpret your message.
+
+Sample Conversation Demo 5
+User: The light bag is near the lamp because it is useful.
+Bot: I resolved the references as: it -> lamp. I interpreted "light" as "low-weight light" meaning not heavy in weight. So I understand the message as: The light bag is near the lamp because lamp is useful. I used the available context and memory to interpret your message.

@@ -1,0 +1,82 @@
+{
+  "bank": {
+    "hint_words": ["money", "deposit", "loan", "river", "shore", "water", "cash", "account"],
+    "fallback_senses": [
+      {
+        "label": "financial bank",
+        "definition": "an institution where people keep, deposit, and borrow money",
+        "keywords": ["money", "deposit", "cash", "loan", "account", "finance", "withdraw"]
+      },
+      {
+        "label": "river bank",
+        "definition": "the land along the edge of a river or stream",
+        "keywords": ["river", "water", "shore", "stream", "fishing", "mud", "sand"]
+      }
+    ]
+  },
+  "bat": {
+    "hint_words": ["cricket", "baseball", "cave", "flying", "night", "wings"],
+    "fallback_senses": [
+      {
+        "label": "sports bat",
+        "definition": "a wooden or metal stick used in sports such as cricket or baseball",
+        "keywords": ["cricket", "baseball", "hit", "pitch", "ball", "match", "player"]
+      },
+      {
+        "label": "animal bat",
+        "definition": "a small flying mammal that is active at night",
+        "keywords": ["cave", "flying", "night", "wings", "animal", "tree", "mammal"]
+      }
+    ]
+  },
+  "crane": {
+    "hint_words": ["bird", "neck", "construction", "lift", "machine", "fly"],
+    "fallback_senses": [
+      {
+        "label": "bird crane",
+        "definition": "a long-legged bird with a long neck",
+        "keywords": ["bird", "neck", "fly", "feathers", "wetland", "animal"]
+      },
+      {
+        "label": "construction crane",
+        "definition": "a tall machine used for lifting heavy objects",
+        "keywords": ["construction", "lift", "machine", "building", "heavy", "site"]
+      }
+    ]
+  },
+  "charge": {
+    "hint_words": ["battery", "phone", "electric", "fee", "accuse", "court", "cost"],
+    "fallback_senses": [
+      {
+        "label": "electrical charge",
+        "definition": "stored electrical energy or the process of supplying power",
+        "keywords": ["battery", "phone", "electric", "power", "current", "plug"]
+      },
+      {
+        "label": "payment charge",
+        "definition": "a price or fee asked for a product or service",
+        "keywords": ["fee", "cost", "bill", "price", "payment", "service"]
+      },
+      {
+        "label": "legal charge",
+        "definition": "a formal accusation of a crime",
+        "keywords": ["accuse", "court", "crime", "police", "legal", "case"]
+      }
+    ]
+  },
+  "light": {
+    "hint_words": ["lamp", "bright", "heavy", "weight", "sun", "bulb"],
+    "fallback_senses": [
+      {
+        "label": "illumination light",
+        "definition": "brightness that makes things visible",
+        "keywords": ["lamp", "bright", "sun", "bulb", "glow", "see"]
+      },
+      {
+        "label": "low-weight light",
+        "definition": "not heavy in weight",
+        "keywords": ["heavy", "weight", "carry", "easy", "small", "thin"]
+      }
+    ]
+  }
+}
